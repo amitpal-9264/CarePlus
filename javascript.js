@@ -2,14 +2,12 @@
   
 alert("Welcome to CarePlus Health!");
 
-  
-document.querySelector(".btn-primary").onclick = function () {
-    this.innerText = "Clicked!";
-};
+let menuBtn = document.getElementById("menu-btn");
+let nav = document.querySelector("header nav");
 
-  
-document.querySelector("form").onsubmit = function () {
-    alert("Form submitted successfully!");
-};
+menuBtn.addEventListener("click", function () {
+  nav.classList.toggle("active");
+});
+
 
 

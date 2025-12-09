@@ -56,6 +56,27 @@ nav a:hover{
   color:#00a38c;
 }
 
+/* this code for hanburger */
+#menu-btn {
+  font-size: 28px;
+  cursor: pointer;
+  display: none;
+}
+@media (max-width: 768px) {
+  #menu-btn {
+    display: block;
+  }
+
+  header nav {
+    display: none;
+    width: 100%;
+  }
+
+  header nav.active {
+    display: block;
+  }
+}
+
 /* middle */
 .middle{
   padding:80px 0;
@@ -332,6 +353,8 @@ footer{
     grid-template-columns:1fr;
   }
 }
+
+
 
 
 
